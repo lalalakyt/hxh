@@ -1,0 +1,114 @@
+
+/* 6-1. Tab: 貪婪之島卡片 */
+.card-5 {
+  display: grid;
+  grid-column-gap: 6px;
+  grid-row-gap: 5px;
+  font-size: 10pt;
+  padding: 5px;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+.cardTitle {
+  padding: 3px;
+  background-color: #d4f1f4;
+  font-size: 12pt;
+}
+.card { 
+  grid-template-columns: 240px;
+}
+.cardDesc {
+  padding: 3px;
+  border: solid 5px gray;
+  font-size: 8pt;
+  height: 7.5em;
+}
+.cardDesc2 {
+  padding: 3px;
+  border: solid 5px gray;
+  font-size: 8pt;
+  height: 6em;
+}
+.cardDescT {
+  padding: 3px;
+  border-top: solid 5px gray;
+  border-left: solid 5px gray;
+  border-right: solid 5px gray;
+  height: 8.5em;
+  text-align: left;
+  font-size: 8pt;
+  height: 8.5em;
+}
+.cardDescT2 {
+  padding: 3px;
+  border-top: solid 5px gray;
+  border-left: solid 5px gray;
+  border-right: solid 5px gray;
+  height: 8.5em;
+  text-align: left;
+  font-size: 8pt;
+  height: 4em;
+}
+.cardDescB {
+  padding: 3px;
+  border-bottom: solid 5px gray;
+  border-left: solid 5px gray;
+  border-right: solid 5px gray;
+  height: 1.5em;
+  text-align: right;
+  font-size: 8pt;
+}
+
+/* 6-2. 貪婪之島卡片 Filter */
+input[name="cardListFilter"]:checked ~ .cardDiv > div > div { display: none;}
+#cardListFilter-ALL:checked ~ .cardDiv > div > div { display: grid;}
+#cardListFilter-ALL:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-ALL"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-SS:checked ~ .cardDiv > div > div[data-filtertype~="SS"] { display: grid;}
+#cardListFilter-SS:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-SS"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-S:checked ~ .cardDiv > div > div[data-filtertype~="S"] { display: grid;}
+#cardListFilter-S:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-S"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-A:checked ~ .cardDiv > div > div[data-filtertype~="A"] { display: grid;}
+#cardListFilter-A:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-A"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-B:checked ~ .cardDiv > div > div[data-filtertype~="B"] { display: grid;}
+#cardListFilter-B:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-B"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-C:checked ~ .cardDiv > div > div[data-filtertype~="C"] { display: grid;}
+#cardListFilter-C:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-C"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-D:checked ~ .cardDiv > div > div[data-filtertype~="D"] { display: grid;}
+#cardListFilter-D:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-D"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-E:checked ~ .cardDiv > div > div[data-filtertype~="E"] { display: grid;}
+#cardListFilter-E:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-E"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-F:checked ~ .cardDiv > div > div[data-filtertype~="F"] { display: grid;}
+#cardListFilter-F:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-F"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-G:checked ~ .cardDiv > div > div[data-filtertype~="G"] { display: grid;}
+#cardListFilter-G:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-G"] { background-color: #2ba6cb; color: black;}
+#cardListFilter-H:checked ~ .cardDiv > div > div[data-filtertype~="H"] { display: grid;}
+#cardListFilter-H:checked ~ div[data-filtertype="CardFilterLabel"] > label[for="cardListFilter-H"] { background-color: #2ba6cb; color: black;}
+
+input[name="cardListFilter"] { display: none;}
+
+.cardHeadFilterList {
+  display: flex;
+  margin: 0;
+  padding: 0px;
+  height: 32px;
+}
+div[data-filtertype="CardFilterLabel"] label {
+  width: 40px;
+  height: 21px;
+  border-top: thin solid;
+  border-bottom: thin solid;
+  display: block;
+  background-color: #888888;
+  color: #ccc;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 10pt;
+  margin: 2px;
+  padding-top: 4px;
+  padding-bottom: 0;
+}
+.cardDiv {
+  overflow-y: scroll;
+  height: 685px;
+}

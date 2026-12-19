@@ -1,0 +1,93 @@
+/* 0. General */
+* {
+  font-family: 'Heiti TC', 'PingFang TC', '微軟正黑體', sans-serif;
+}
+p {
+  padding: 0 0.25em 0 0;
+  margin: 0.5em 0 0 0;
+}
+.blue  { color: blue;}
+.green { color: green;}
+.red   { color: red;}
+
+
+/* 1. 主要 Tab */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  -moz-column-gap: 2px;
+       column-gap: 2px;
+  margin: 0em auto;
+  max-width: 99%;
+  width: 100%;
+}
+.tabs > input[type=radio] {
+  display: none;
+}
+.tabs > input[type=radio]:checked + label {
+  color: black;
+  background-color: #5caa5d;
+  transform: translatey(1px);
+}
+.tabs > input[type=radio]:checked + label + .tab-content {
+  display: block;
+}
+.tabs > input[type=radio]:checked + label + .tab-content2 {
+  display: block;
+}
+.tabs > label[data-filtertype="mainTab"] {
+  padding: 0.3em 0.3em;
+  color: #ccc;
+  border: 1px solid #ccc;
+  border-bottom: unset;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  cursor: pointer;
+  order: 0;
+  font-size: 11pt;
+}
+.tabs > label:hover {
+  color: black;
+}
+.tabs > .tab-content {
+  display: none;
+  padding: 5px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  order: 1;
+  height: 715px;
+  width: 1280px;
+  overflow-y: scroll;
+}
+.tabs > .tab-content2 {
+  display: none;
+  padding: 5px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  order: 1;
+  height: 715px;
+  width: 1280px;
+  overflow-y: hidden;
+}
+
+
+/* 2-1. 有底色的標頭 */
+.title {
+  font-size: 20pt;
+  border: 1px solid #d6cdcd;
+  color: #fff;
+  background-color: #000;
+  padding: 12px;
+}
+
+/* 2-2. 沒有底色的標頭 */
+.title2 {
+  font-size: 20pt;
+  font-weight: bold;
+  border-bottom: 1px solid #d6cdcd;
+  padding: 20px 10px 10px 10px;
+  color: blue;
+}

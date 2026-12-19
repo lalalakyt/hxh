@@ -1,0 +1,78 @@
+/* 4. Tab: 漫畫 */
+.comic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column-gap: 0;
+  grid-row-gap: 3px;
+  font-size: 10pt;
+}
+.comic div {
+  border-bottom: solid 5px gray;
+}
+.comicDesc {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-column-gap: 3px;
+  grid-row-gap: 0;
+  padding-bottom: 0.5em;
+}
+.comicDesc div {
+  border: 0;
+}
+.comicDesc > div:nth-child(2) {
+  padding-top: 0.5em;
+}
+.comicDesc li {
+  padding: 0.5em 0 0 1em;
+  line-height: 1.3em;
+}
+.comicChapTitle {
+  margin-top: 0.5em;
+  color: blue;
+}
+
+/* 5. Tab: 動畫 */
+.anime {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  grid-column-gap: 0;
+  grid-row-gap: 5px;
+  font-size: 10pt;
+  padding-top: 5px;
+}
+.anime > div:nth-child(2) {
+  padding-left: 5px;
+}
+.animeTitle {
+  padding: 3px;
+  background-color: #d4f1f4;
+  font-size: 9pt;
+}
+.animeGrid {
+  display: grid;
+  grid-template-columns: 3.5em 1fr;
+  background-color: #acc;
+  font-size: 10pt;
+}
+.animeGrid div {
+  margin: 3px 0 3px 0;
+}
+.animeDesc {
+  margin: 3px 0 3px 0;
+}
+.animeGrid-4 {
+  display: grid;
+  grid-column-gap: 6px;
+  grid-row-gap: 5px;
+  font-size: 10pt;
+  padding: 5px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.animeGrid-6 {
+  display: grid;
+  grid-column-gap: 6px;
+  grid-row-gap: 5px;
+  font-size: 10pt;
+  padding: 5px;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+}
