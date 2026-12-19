@@ -91,6 +91,20 @@
 .grid-1-3-b-r { grid-area: grid-1-3-b-m;}
 .grid-1-3-b-r { grid-area: grid-1-3-b-r;}
 
+.grid-2-3 {
+  display: grid;
+  grid-template-columns: 33.33% 16.7% 16.7% 33.3%;
+  grid-template-rows: 50% 50%;
+  grid-template-areas: 
+    "grid-2-3-t-l grid-2-3-t-l grid-2-3-t-r grid-2-3-t-r" "grid-2-3-b-l grid-2-3-b-m grid-2-3-b-m grid-2-3-b-r";
+}
+.grid-2-3 div { border: 0;}
+.grid-2-3-t-l { grid-area: grid-2-3-t-l;}
+.grid-2-3-t-r { grid-area: grid-2-3-t-r;}
+.grid-2-3-b-l { grid-area: grid-2-3-b-l;}
+.grid-2-3-b-m { grid-area: grid-2-3-b-m;}
+.grid-2-3-b-r { grid-area: grid-2-3-b-r;}
+
 .grid-2-1 {
   display: grid;
   grid-template-columns: 50% 50%;
