@@ -19,13 +19,13 @@
 .cardDesc {
   padding: 3px;
   border: solid 5px gray;
-  font-size: 8pt;
+  font-size: 10pt;
   height: 7.5em;
 }
 .cardDesc2 {
   padding: 3px;
   border: solid 5px gray;
-  font-size: 8pt;
+  font-size: 10pt;
   height: 6em;
 }
 .cardDescT {
@@ -35,7 +35,7 @@
   border-right: solid 5px gray;
   height: 8.5em;
   text-align: left;
-  font-size: 8pt;
+  font-size: 10pt;
   height: 8.5em;
 }
 .cardDescT2 {
@@ -45,7 +45,7 @@
   border-right: solid 5px gray;
   height: 8.5em;
   text-align: left;
-  font-size: 8pt;
+  font-size: 10pt;
   height: 4em;
 }
 .cardDescB {
@@ -55,7 +55,7 @@
   border-right: solid 5px gray;
   height: 1.5em;
   text-align: right;
-  font-size: 8pt;
+  font-size: 10pt;
 }
 
 /* 6-2. 貪婪之島卡片 Filter */

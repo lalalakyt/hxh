@@ -40,13 +40,11 @@
   font-size: 10pt;
   padding-top: 5px;
 }
-.anime > div:nth-child(2) {
-  padding-left: 5px;
-}
 .animeTitle {
   padding: 3px;
   background-color: #d4f1f4;
   font-size: 9pt;
+  margin-top: 5px;
 }
 .animeGrid {
   display: grid;

@@ -91,3 +91,17 @@ p {
   padding: 20px 10px 10px 10px;
   color: blue;
 }
+
+/* 3. iframe */
+iframe {
+  margin: 0;
+  padding: 0;
+  border: none;
+  width: 100%;
+  height: 100%;
+  overflow: none;
+}
+
+/* 4. header */
+.head > span:nth-child(1) { position: absolute; left: 1090px; top: 15px; color: #aaa; font-size: 10pt;}
+.head > span:nth-child(2) { position: absolute; left: 1235px; top: 3px;}
