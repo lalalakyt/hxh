@@ -1,0 +1,60 @@
+/* 8. 會長選舉 */
+.vote {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #d6cdcd;
+}
+.vote > div {
+  padding-left: 2px;
+  border-right: 1px solid #d6cdcd;
+  font-size: 9pt;  
+}
+.vote > div:nth-child(1) {border-left: 1px solid #d6cdcd;}
+.voteTitle {
+  background-color: #d4f1f4;
+  grid-column-gap: 3px;
+  padding: 5px;
+  border-top: 1px solid #d6cdcd;
+  border-bottom: 1px solid #d6cdcd;
+  text-align: left;
+  font-size: 12pt;  
+}
+.voteHead {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  grid-column-gap: 3px;
+  padding: 5px;
+  border-bottom: 1px solid #d6cdcd;
+  text-align: right;
+}
+.voteListA, .voteListHeadA {
+  display: grid;
+  grid-template-columns: 1em 6em 2em;
+  grid-column-gap: 3px;
+  padding: 5px;
+  border-bottom: 1px solid #d6cdcd;
+}
+.voteListB, .voteListHeadB {
+  display: grid;
+  grid-template-columns: 1em 6em 2em 0.7em;
+  grid-column-gap: 3px;
+  padding: 5px;
+  border-bottom: 1px solid #d6cdcd;
+}
+.voteListA, .voteListB {
+  background-color: #000;
+  color: #fff;
+}
+.voteListHeadA, .voteListHeadB {
+  background-color: #d6cdcd;
+}
+.voteListA > div:nth-child(1) { text-align: right;}
+.voteListA > div:nth-child(2) { text-align: left;}
+.voteListA > div:nth-child(3) { text-align: right;}
+.voteListB > div:nth-child(1) { text-align: right;}
+.voteListB > div:nth-child(2) { text-align: left;}
+.voteListB > div:nth-child(3) { text-align: right;}
+.voteListB > div:nth-child(4) { text-align: center;}
+.voteHead > div:nth-child(1) { text-align: left;}
+.voteHead > div:nth-child(2) { text-align: right;}
