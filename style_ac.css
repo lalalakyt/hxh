@@ -8,6 +8,7 @@
 }
 .comic div {
   border-bottom: solid 5px gray;
+  margin-top: 5px;
 }
 .comicDesc {
   display: grid;
@@ -15,6 +16,9 @@
   grid-column-gap: 3px;
   grid-row-gap: 0;
   padding-bottom: 0.5em;
+}
+.comicDesc2 {
+  max-height: 150px;
 }
 .comicDesc div {
   border: 0;
@@ -61,7 +65,7 @@
   margin: 3px 0 3px 0;
 }
 .animeDesc {
-  margin: 3px 0 3px 0;
+  margin: 3px 0 3px 3px;
 }
 .animeGrid-4 {
   display: grid;
@@ -70,12 +74,4 @@
   font-size: 10pt;
   padding: 5px;
   grid-template-columns: 1fr 1fr 1fr 1fr;
-}
-.animeGrid-6 {
-  display: grid;
-  grid-column-gap: 6px;
-  grid-row-gap: 5px;
-  font-size: 10pt;
-  padding: 5px;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
 }
